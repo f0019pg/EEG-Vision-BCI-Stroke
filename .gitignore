@@ -1,0 +1,26 @@
+# Clinical / EEG data and local configuration are never part of this code release.
+data/
+private/
+internal/
+results/
+local/
+cache/
+*.local.json
+*.xdf
+*.fif
+*.fif.gz
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.xlsx
+*.xls
+*.docx
+*.pptx
+*.bundle
+__pycache__/
+*.py[cod]
+.venv/
+.env

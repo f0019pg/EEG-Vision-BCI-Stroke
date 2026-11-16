@@ -1,0 +1,2 @@
+# Keep release source line endings consistent across operating systems.
+* text=auto eol=lf

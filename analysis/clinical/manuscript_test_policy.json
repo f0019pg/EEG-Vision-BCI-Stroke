@@ -1,0 +1,28 @@
+{
+  "provenance_note": "Explicit reconstruction of the reported Table 4 tests from the author-confirmed clinical values. The historical analysis script was not independently recovered. These choices are not automatically selected by this program. Exact sign/label permutation results are separate sensitivity analyses.",
+  "within": {
+    "BCI": {
+      "FMA-UE": "wilcoxon_exact",
+      "BBT": "paired_t",
+      "Grip": "paired_t",
+      "Tip pinch": "paired_t",
+      "Lateral pinch": "paired_t"
+    },
+    "Control": {
+      "FMA-UE": "wilcoxon_asymptotic",
+      "BBT": "wilcoxon_asymptotic",
+      "Grip": "paired_t",
+      "Tip pinch": "wilcoxon_asymptotic",
+      "Lateral pinch": "wilcoxon_asymptotic"
+    }
+  },
+  "between": {
+    "FMA-UE": "mannwhitney_asymptotic_p",
+    "BBT": "mannwhitney_asymptotic_p"
+  },
+  "within_sidedness": "two-sided",
+  "wilcoxon_zero_method": "wilcox",
+  "wilcoxon_continuity_correction": false,
+  "mannwhitney_continuity_correction": true,
+  "confidence_interval": "Welch interval for difference of mean change scores; separate from rank-test p values"
+}

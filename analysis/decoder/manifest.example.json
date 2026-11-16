@@ -1,0 +1,13 @@
+{
+  "sessions": [
+    {
+      "participant_id": "P001",
+      "session_id": 1,
+      "include": true,
+      "train_path": "P001/session01/calibration.xdf",
+      "rehab_path": "P001/session01/rehabilitation.xdf",
+      "train_gap_indices": [],
+      "rest_segment_end_overrides": []
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "base_dir": "../../../../private_data/study",
+  "epochs_dir": "../../../../local_results/longitudinal/epochs",
+  "metrics_dir": "../../../../local_results/longitudinal/metrics",
+  "participant_order": ["patient001", "patient002", "patient003", "patient004", "patient005", "patient006"],
+  "right_hemisphere_impaired": [],
+  "expected_sessions": 88,
+  "max_workers": 4,
+  "calculation_jobs": 4
+}
